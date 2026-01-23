@@ -18,7 +18,7 @@ En el televisor, los formatos nfo y strm los he visto en un servidor [Jellyfin](
 
 Adjunto un Jupyter Notebook en Google Colab el cual puede ingresar las urls del contenido que quiere ver y posteriormente inicializar el código sin necesidad de instalar python. Después de obtener la información y generar los distintos formatos especificados, se va a comprimir los archivos creados en zip para su descarga.
 
-[![Abrir en Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/infomentario/RTVCPlayEnTelevisor/blob/main/notebook/RTVCPlayEnTelevisor.ipynb
+*Acceda aquí:* [![Abrir en Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/infomentario/RTVCPlayEnTelevisor/blob/main/notebook/RTVCPlayEnTelevisor.ipynb
 )
 
 ## Requerimientos
